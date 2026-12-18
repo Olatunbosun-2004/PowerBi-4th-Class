@@ -4,11 +4,11 @@
 
 ### COVID-19 Analysis per Continent
 
-![COVID-19 Analysis per Continent](images/covid19_dashboard_page_1.png)
+![COVID-19 Analysis per Continent](covid19_dashboard_page_1.png)
 
 ### COVID-19 Analysis in the USA
 
-![COVID-19 Analysis in the USA](images/covid19_dashboard_page_2.png)
+![COVID-19 Analysis in the USA](covid19_dashboard_page_2.png)
 
 ## Project Overview
 
