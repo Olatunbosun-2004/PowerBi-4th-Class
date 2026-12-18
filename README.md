@@ -93,8 +93,6 @@ Based on the figures displayed in the dashboard:
 
 
   ## Project Files
-
-- [View COVID-19 Dashboard PDF](%20COVID-19%20ANALYSIS%20(1).pdf)
 - [View Power BI Class Dashboard PDF](Power%20Bi%204th%20class.pdf)
 - [Download COVID-19 Dataset (CSV)](covid_19_clean_complete.csv)
 - [View Dashboard Preview – Continent Analysis](covid19_dashboard_page_1.png)
