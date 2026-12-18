@@ -91,12 +91,16 @@ Based on the figures displayed in the dashboard:
 
 *Note: These insights reflect the aggregations displayed in the Power BI report. The figures should be interpreted in the context of the dataset and the dashboard's measure definitions, rather than as current live COVID-19 statistics.*
 
-## Project Files
 
-- **Dashboard Preview (Continent Analysis):** `images/covid19_dashboard_page_1.png`
-- **Dashboard Preview (USA Analysis):** `images/covid19_dashboard_page_2.png`
-- **Dataset:** `covid_19_clean_complete.csv`
-- **Power BI Report:** Power BI `.pbix` file, if included in the repository.
+  ## Project Files
+
+- [View COVID-19 Dashboard PDF](%20COVID-19%20ANALYSIS%20(1).pdf)
+- [View Power BI Class Dashboard PDF](Power%20Bi%204th%20class.pdf)
+- [Download COVID-19 Dataset (CSV)](covid_19_clean_complete.csv)
+- [View Dashboard Preview – Continent Analysis](covid19_dashboard_page_1.png)
+- [View Dashboard Preview – USA Analysis](covid19_dashboard_page_2.png)
+
+
 
 ## Conclusion
 
